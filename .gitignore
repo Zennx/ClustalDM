@@ -1,3 +1,38 @@
-#ignore output_dir
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Output directories
 /nucleic_test_final/
+/dev_notes/
+/prototypes/
+output_*/
+cluster_pdbs/
+
+# Temporary files
+*.tmp
+*_temp_*.pdb
+*_sasa_viewer.pdb
+*_meta.txt
+
+# OS files
+.DS_Store
+._.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Virtual environments
+venv/
+env/
+ENV/
 
